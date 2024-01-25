@@ -1,6 +1,6 @@
 
 ![65fc34c3-68c7-4b24-9817-9abadf9b56cc](https://github.com/Leanshake/Lean-Savage/assets/157693022/cdc28e68-d63e-4ea0-a1c7-f31b1290b5cc)
-#[Lean Savage](https://musics.to/Lean-Savage)
+[Lean Savage](https://musics.to/Lean-Savage)
 Is an underground artist from Zimbabwe
 Born Dylan Simphiwe Ncube to Vusa Ncube and Juliet Dumbu
 Started writing songs at age Seven
